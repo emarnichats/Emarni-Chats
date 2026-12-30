@@ -1,0 +1,20 @@
+{
+  "brand": "\u03bemarni",
+  "studio": "Raflido Studios",
+  "palette": {
+    "coral": "#F86C4B",
+    "coralWarm": "#F75F51",
+    "coralRed": "#F44F56",
+    "pink": "#F23963",
+    "hotPink": "#EF226D",
+    "magenta": "#EA0878",
+    "magentaDeep": "#D4066C",
+    "white": "#FFFFFF",
+    "black": "#0A0A0A",
+    "surface": "#1C1C1E"
+  },
+  "gradients": {
+    "primary": "linear-gradient(180deg, #F86C4B 0%, #F44F56 30%, #F23963 50%, #EF226D 70%, #EA0878 100%)",
+    "diagonal": "linear-gradient(135deg, #F86C4B 0%, #F23963 50%, #EA0878 100%)"
+  }
+}

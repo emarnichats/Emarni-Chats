@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /admin/
+Disallow: /database.rules.json
+Disallow: /Emarni-Chats/admin.html
+Disallow: /Emarni-Chats/admin/
+Disallow: /Emarni-Chats/database.rules.json
+
+Sitemap: https://emarnichats.github.io/Emarni-Chats/sitemap.xml

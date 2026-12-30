@@ -1,0 +1,138 @@
+{
+  "generatedAt": "2026-12-29T13:16:07.200Z",
+  "root": "/home/user/Dola/chats/38418709208618769/emarni-work/extracted/EMARNI-upgraded-v28",
+  "totals": {
+    "PASS": 17,
+    "FAIL": 0,
+    "BLOCKED-LIVE": 0
+  },
+  "results": [
+    {
+      "id": "A01",
+      "name": "JavaScript syntax (node --check) on all JS files",
+      "status": "PASS",
+      "detail": "57 files checked; failures: 0",
+      "extra": []
+    },
+    {
+      "id": "A02",
+      "name": "ES module imports resolve and named exports exist",
+      "status": "PASS",
+      "detail": "All relative imports resolve."
+    },
+    {
+      "id": "A03",
+      "name": "HTML local asset/file references exist",
+      "status": "PASS",
+      "detail": "All local references resolve."
+    },
+    {
+      "id": "A04",
+      "name": "Static DOM id references resolve in HTML (admin sections render dynamically)",
+      "status": "PASS",
+      "detail": "0 unresolved app-level id(s); 0 dynamic admin-section ids (rendered into mount nodes).",
+      "extra": {
+        "appMissing": [],
+        "adminDynamic": []
+      }
+    },
+    {
+      "id": "A05",
+      "name": "No emoji in interface code (flag emoji, reactions, sparkles, warnings)",
+      "status": "PASS",
+      "detail": "0 emoji occurrences found.",
+      "extra": []
+    },
+    {
+      "id": "A06",
+      "name": "Firebase rules valid JSON and OTP admin nodes closed",
+      "status": "PASS",
+      "detail": "2 rule file(s) parsed; sensitive nodes closed."
+    },
+    {
+      "id": "A07",
+      "name": "Cloud Functions do not persist reversible passwords",
+      "status": "PASS",
+      "detail": "No reversible password persistence."
+    },
+    {
+      "id": "A08",
+      "name": "PWA manifest and service worker present with referenced assets",
+      "status": "PASS",
+      "detail": "service worker cache: xmarni-shell-v29"
+    },
+    {
+      "id": "A09",
+      "name": "No large video persisted as Base64 in Realtime Database",
+      "status": "PASS",
+      "detail": "MEDIA_LIMITS defined: MEDIA_LIMITS = { imageMaxSide: 1280, imageCapBytes: 230_000, // ~307 KB base64 string after encoding avatarMaxSide: 420, avatarCapBytes: 120_000, coverMaxSide: 1080, coverCapBytes: 200_000"
+    },
+    {
+      "id": "A10",
+      "name": "Project file inventory",
+      "status": "PASS",
+      "detail": "116 files total; extensions: {\"nojekyll\":1,\"md\":30,\"js\":57,\"css\":4,\"html\":3,\"png\":8,\"json\":6,\"jpg\":1,\"ico\":1,\"webmanifest\":1,\"txt\":1,\"xml\":1,\"mjs\":1,\"example\":1}",
+      "extra": {
+        "total": 116,
+        "byExt": {
+          "nojekyll": 1,
+          "md": 30,
+          "js": 57,
+          "css": 4,
+          "html": 3,
+          "png": 8,
+          "json": 6,
+          "jpg": 1,
+          "ico": 1,
+          "webmanifest": 1,
+          "txt": 1,
+          "xml": 1,
+          "mjs": 1,
+          "example": 1
+        }
+      }
+    },
+    {
+      "id": "A11",
+      "name": "Geography dataset: ~195 countries with ISO codes, BD 8 divisions / 64 districts",
+      "status": "PASS",
+      "detail": "ISO-coded country entries: 201; division blocks: 8"
+    },
+    {
+      "id": "A12",
+      "name": "Premium themes registered in prefs and settings UI",
+      "status": "PASS",
+      "detail": "All required themes present."
+    },
+    {
+      "id": "A13",
+      "name": "Weather effects: disabled toggle, edge-confined rain/snow, corner flash, sound off by default",
+      "status": "PASS",
+      "detail": "Weather FX guards and confinement present."
+    },
+    {
+      "id": "A14",
+      "name": "Self-service data export and reauthenticated account deletion",
+      "status": "PASS",
+      "detail": "Export + secure deletion wired."
+    },
+    {
+      "id": "A15",
+      "name": "Call: screen share / PiP feature detection and WebRTC track cleanup",
+      "status": "PASS",
+      "detail": "Guards and cleanup present."
+    },
+    {
+      "id": "A16",
+      "name": "Firebase rules cover self-service deletion audit node",
+      "status": "PASS",
+      "detail": "userDeletions rule present."
+    },
+    {
+      "id": "A17",
+      "name": "Chat reactions use SVG icon names (no emoji glyphs)",
+      "status": "PASS",
+      "detail": "reaction tokens: heart,check,sparkle"
+    }
+  ]
+}

@@ -1,0 +1,1113 @@
+/* ==========================================================================
+   ξmarni (EMARNI) — Premium Brand Identity, Unified Design System,
+   10 Themes & GPU-Accelerated Motion Library
+   Studio: Raflido Studios
+   Authoritative Palette Extracted Directly From Official Logo (16923.jpg)
+   ========================================================================== */
+
+:root {
+  /* Official ξmarni Logo Color Tokens */
+  --xm-coral: #F86C4B;
+  --xm-coral-warm: #F75F51;
+  --xm-coral-red: #F44F56;
+  --xm-pink: #F23963;
+  --xm-hotpink: #EF226D;
+  --xm-magenta: #EA0878;
+  --xm-magenta-deep: #D4066C;
+  --xm-white: #FFFFFF;
+  --xm-black: #0A0A0A;
+  --xm-surface: #1C1C1E;
+
+  /* Official Gradients */
+  --xm-grad: linear-gradient(180deg, #F86C4B 0%, #F44F56 30%, #F23963 50%, #EF226D 70%, #EA0878 100%);
+  --xm-grad-diag: linear-gradient(135deg, #F86C4B 0%, #F23963 50%, #EA0878 100%);
+  --xm-grad-soft: linear-gradient(135deg, rgba(248, 108, 75, 0.16) 0%, rgba(234, 8, 120, 0.12) 100%);
+  --xm-glow: 0 10px 32px rgba(242, 57, 99, 0.34);
+
+  /* Spacing & Radius Tokens */
+  --xm-r-sm: 10px;
+  --xm-r-md: 14px;
+  --xm-r-lg: 18px;
+  --xm-r-xl: 24px;
+  --xm-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --xm-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --xm-custom-accent: #F23963;
+
+  /* Badge Colors */
+  --badge-vip: #E53935;
+  --badge-verified: #2563EB;
+  --badge-member: #16A34A;
+}
+
+/* ---------- Official ξmarni Logo Mark & Wordmark ---------- */
+.xm-logo-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 24%;
+  background: var(--xm-grad);
+  box-shadow: 0 10px 28px rgba(242, 57, 99, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  overflow: hidden;
+  user-select: none;
+}
+.xm-logo-mark img {
+  width: 76%;
+  height: 76%;
+  object-fit: contain;
+  display: block;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.18));
+}
+.rail-mark .xm-logo-mark { width: 42px; height: 42px; border-radius: 13px; }
+.auth-mark .xm-logo-mark { width: 68px; height: 68px; border-radius: 20px; }
+.splash-brand .xm-logo-mark {
+  width: 112px;
+  height: 112px;
+  border-radius: 30px;
+  box-shadow: 0 22px 58px rgba(234, 8, 120, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.22);
+}
+
+.xm-wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  font-family: var(--head);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+.xm-wm-xi {
+  background: var(--xm-grad-diag);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-size: 1.15em;
+  padding-right: 0.03em;
+}
+
+/* ---------- Official ξmarni Animated Splash Intro ---------- */
+.splash.xm-splash {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(248, 108, 75, 0.26), transparent 54%),
+    radial-gradient(ellipse at 50% 100%, rgba(234, 8, 120, 0.24), transparent 55%),
+    #0A0A0A;
+}
+.splash-wordmark-stage {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.12em;
+  margin-top: 10px;
+}
+.splash-wordmark-stage .xm-xi-glide {
+  display: inline-grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 19px;
+  background: var(--xm-grad);
+  box-shadow: 0 16px 42px rgba(242, 57, 99, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  transform-origin: center;
+  animation: xmLogoReveal 0.85s var(--xm-ease) both;
+}
+.splash-wordmark-stage .xm-xi-glide img {
+  width: 74%;
+  height: 74%;
+  object-fit: contain;
+}
+.splash-wordmark-stage .xm-marni-reveal {
+  font-family: var(--head);
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: #FFFFFF;
+  text-shadow: 0 0 28px rgba(242, 57, 99, 0.45);
+  opacity: 0;
+  transform: translateX(-14px);
+  animation: xmWordReveal 0.65s var(--xm-ease) 0.38s forwards;
+}
+.splash.xm-splash .brand-tag {
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 11.5px;
+  color: rgba(255, 255, 255, 0.72);
+  opacity: 0;
+  animation: xmFadeUp 0.55s var(--xm-ease) 0.55s forwards;
+}
+.splash.xm-splash .meter i {
+  background: var(--xm-grad-diag);
+  box-shadow: 0 0 14px rgba(242, 57, 99, 0.55);
+}
+.splash.xm-splash .trail.t1 {
+  border-color: rgba(248, 108, 75, 0.45);
+}
+.splash.xm-splash .trail.t2 {
+  border-color: rgba(234, 8, 120, 0.42);
+}
+
+@keyframes xmLogoReveal {
+  0% { opacity: 0; transform: scale(0.55) translateY(16px) rotate(-10deg); }
+  55% { opacity: 1; transform: scale(1.06) translateY(-4px) rotate(3deg); }
+  100% { opacity: 1; transform: scale(1) translateY(0) rotate(0deg); }
+}
+@keyframes xmWordReveal {
+  0% { opacity: 0; transform: translateX(-14px); filter: blur(4px); }
+  100% { opacity: 1; transform: translateX(0); filter: blur(0); }
+}
+@keyframes xmFadeUp {
+  0% { opacity: 0; transform: translateY(8px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- 10 Premium Themes — User Website ---------- */
+/* 5. ξmarni Glow (Signature coral-to-magenta on obsidian) */
+html[data-theme-key="glow"] {
+  --bg: #0A0A0A;
+  --bg2: #121014;
+  --panel: rgba(20, 18, 22, 0.94);
+  --panel2: #1C1C1E;
+  --glass: rgba(28, 24, 30, 0.78);
+  --line: rgba(255, 255, 255, 0.09);
+  --line-strong: rgba(242, 57, 99, 0.48);
+  --text: #FFFFFF;
+  --muted: #B0A9B4;
+  --accent: #F23963;
+  --accent2: #EA0878;
+  --accent3: #F86C4B;
+}
+html[data-theme-key="glow"] body {
+  background:
+    radial-gradient(ellipse at 10% 0%, rgba(248, 108, 75, 0.22), transparent 44%),
+    radial-gradient(ellipse at 92% 95%, rgba(234, 8, 120, 0.2), transparent 46%),
+    var(--bg);
+}
+
+/* 6. Midnight Premium */
+html[data-theme-key="midnight"] {
+  --bg: #060913;
+  --bg2: #0C1222;
+  --panel: rgba(12, 18, 34, 0.95);
+  --panel2: #141D35;
+  --glass: rgba(20, 29, 53, 0.78);
+  --line: rgba(148, 163, 184, 0.14);
+  --line-strong: rgba(242, 57, 99, 0.42);
+  --text: #F8FAFC;
+  --muted: #94A3B8;
+  --accent: #F23963;
+  --accent2: #F86C4B;
+  --accent3: #FB7185;
+}
+html[data-theme-key="midnight"] body {
+  background:
+    radial-gradient(ellipse at 15% 0%, rgba(56, 189, 248, 0.12), transparent 42%),
+    radial-gradient(ellipse at 85% 100%, rgba(242, 57, 99, 0.16), transparent 45%),
+    var(--bg);
+}
+
+/* 7. Aurora Glass */
+html[data-theme-key="aurora"] {
+  --bg: #070B12;
+  --bg2: #0E1520;
+  --panel: rgba(14, 21, 32, 0.74);
+  --panel2: rgba(26, 36, 52, 0.72);
+  --glass: rgba(24, 34, 48, 0.62);
+  --line: rgba(255, 255, 255, 0.12);
+  --line-strong: rgba(248, 108, 75, 0.42);
+  --text: #F8FAFC;
+  --muted: #A1B0C4;
+  --accent: #F44F56;
+  --accent2: #EA0878;
+  --accent3: #38BDF8;
+}
+html[data-theme-key="aurora"] body {
+  background:
+    radial-gradient(ellipse at 0% 10%, rgba(248, 108, 75, 0.22), transparent 42%),
+    radial-gradient(ellipse at 100% 0%, rgba(45, 212, 191, 0.16), transparent 44%),
+    radial-gradient(ellipse at 65% 100%, rgba(234, 8, 120, 0.2), transparent 48%),
+    var(--bg);
+}
+
+/* 8. Coral Sunset */
+html[data-theme-key="coral"] {
+  --bg: #140B0E;
+  --bg2: #1E1116;
+  --panel: rgba(30, 17, 22, 0.94);
+  --panel2: #2A161D;
+  --glass: rgba(42, 22, 29, 0.8);
+  --line: rgba(255, 215, 205, 0.12);
+  --line-strong: rgba(248, 108, 75, 0.5);
+  --text: #FFF7F5;
+  --muted: #CBB0B4;
+  --accent: #F86C4B;
+  --accent2: #F23963;
+  --accent3: #FFB49A;
+}
+html[data-theme-key="coral"] body {
+  background:
+    radial-gradient(ellipse at 18% 0%, rgba(248, 108, 75, 0.26), transparent 48%),
+    radial-gradient(ellipse at 90% 95%, rgba(239, 34, 109, 0.22), transparent 48%),
+    var(--bg);
+}
+
+/* 9. Minimal White */
+html[data-theme-key="minimal"] {
+  --bg: #F8F9FB;
+  --bg2: #FFFFFF;
+  --panel: rgba(255, 255, 255, 0.96);
+  --panel2: #F1F3F7;
+  --glass: rgba(255, 255, 255, 0.88);
+  --line: rgba(15, 23, 42, 0.1);
+  --line-strong: rgba(242, 57, 99, 0.42);
+  --text: #0F172A;
+  --muted: #526074;
+  --accent: #F23963;
+  --accent2: #EA0878;
+  --accent3: #F86C4B;
+}
+html[data-theme-key="minimal"] body {
+  background:
+    radial-gradient(ellipse at 0% 0%, rgba(248, 108, 75, 0.08), transparent 42%),
+    radial-gradient(ellipse at 100% 100%, rgba(234, 8, 120, 0.07), transparent 44%),
+    var(--bg);
+}
+html[data-theme-key="minimal"] input,
+html[data-theme-key="minimal"] select,
+html[data-theme-key="minimal"] textarea {
+  background: #F4F6FA;
+  border-color: rgba(15, 23, 42, 0.14);
+  color: #0F172A;
+}
+
+/* 10. Custom User Theme */
+html[data-theme-key="custom"] {
+  --accent: var(--xm-custom-accent, #F23963);
+  --accent2: color-mix(in srgb, var(--xm-custom-accent, #F23963) 82%, #000000);
+  --accent3: color-mix(in srgb, var(--xm-custom-accent, #F23963) 72%, #FFFFFF);
+  --line-strong: color-mix(in srgb, var(--xm-custom-accent, #F23963) 48%, transparent);
+}
+
+/* Brand-polished primary buttons across dark/light themes */
+.btn:not(.ghost):not(.danger) {
+  background: var(--xm-grad-diag);
+  color: #FFFFFF;
+  box-shadow: 0 8px 24px rgba(242, 57, 99, 0.28);
+}
+.btn:not(.ghost):not(.danger):hover {
+  box-shadow: 0 12px 30px rgba(234, 8, 120, 0.36);
+}
+
+/* ---------- Admin Dashboard Extra Themes (5–10) ---------- */
+html[data-atheme="glow"] {
+  --ad-bg: #0A0A0A;
+  --ad-panel: #141216;
+  --ad-panel2: #1C1C1E;
+  --ad-line: rgba(255, 255, 255, 0.09);
+  --ad-text: #FFFFFF;
+  --ad-muted: #B0A9B4;
+  --ad-accent: #F23963;
+  --ad-accent2: #EA0878;
+}
+html[data-atheme="midnight"] {
+  --ad-bg: #060913;
+  --ad-panel: #0C1222;
+  --ad-panel2: #141D35;
+  --ad-line: rgba(148, 163, 184, 0.14);
+  --ad-text: #F8FAFC;
+  --ad-muted: #94A3B8;
+  --ad-accent: #F23963;
+  --ad-accent2: #F86C4B;
+}
+html[data-atheme="aurora"] {
+  --ad-bg: #070B12;
+  --ad-panel: rgba(14, 21, 32, 0.88);
+  --ad-panel2: rgba(26, 36, 52, 0.82);
+  --ad-line: rgba(255, 255, 255, 0.12);
+  --ad-text: #F8FAFC;
+  --ad-muted: #A1B0C4;
+  --ad-accent: #F44F56;
+  --ad-accent2: #EA0878;
+}
+html[data-atheme="coral"] {
+  --ad-bg: #140B0E;
+  --ad-panel: #1E1116;
+  --ad-panel2: #2A161D;
+  --ad-line: rgba(255, 215, 205, 0.12);
+  --ad-text: #FFF7F5;
+  --ad-muted: #CBB0B4;
+  --ad-accent: #F86C4B;
+  --ad-accent2: #F23963;
+}
+html[data-atheme="minimal"] {
+  --ad-bg: #F6F7FA;
+  --ad-panel: #FFFFFF;
+  --ad-panel2: #F0F2F6;
+  --ad-line: rgba(15, 23, 42, 0.1);
+  --ad-text: #0F172A;
+  --ad-muted: #526074;
+  --ad-accent: #F23963;
+  --ad-accent2: #EA0878;
+  --ad-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+}
+
+/* Admin brand mark override using official ξmarni logo */
+.gate-logo.xm-admin-logo,
+.side-mark.xm-admin-logo,
+.logo-mark.xm-admin-logo {
+  background: var(--xm-grad);
+  padding: 0;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 10px 26px rgba(242, 57, 99, 0.34);
+}
+.gate-logo.xm-admin-logo img,
+.side-mark.xm-admin-logo img,
+.logo-mark.xm-admin-logo img {
+  width: 76%;
+  height: 76%;
+  object-fit: contain;
+}
+
+/* ---------- Chat Bubble Style Customization ---------- */
+html[data-bubbles="sharp"] .bubble { border-radius: 6px !important; }
+html[data-bubbles="pill"] .bubble { border-radius: 22px !important; }
+
+/* ---------- ξmarni Badge System ---------- */
+.xm-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  margin-left: 5px;
+  vertical-align: -2px;
+  flex: none;
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+.xm-badge.vip { background: linear-gradient(135deg, #FF5252, #C62828); }
+.xm-badge.verified { background: linear-gradient(135deg, #3B82F6, #1D4ED8); }
+.xm-badge.member { background: linear-gradient(135deg, #22C55E, #15803D); }
+.xm-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+.xm-badge-pill.vip { background: linear-gradient(135deg, #FF5252, #C62828); }
+.xm-badge-pill.verified { background: linear-gradient(135deg, #3B82F6, #1D4ED8); }
+.xm-badge-pill.member { background: linear-gradient(135deg, #22C55E, #15803D); }
+.badge-tier-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+.badge-tier-card {
+  border: 1px solid var(--line, var(--ad-line));
+  border-radius: 16px;
+  padding: 16px;
+  background: var(--panel2, var(--ad-panel2));
+  display: grid;
+  gap: 8px;
+  transition: transform 0.2s var(--xm-ease), border-color 0.2s;
+}
+.badge-tier-card:hover { transform: translateY(-2px); border-color: var(--xm-pink); }
+
+/* ---------- Smooth GPU-Accelerated Animations ---------- */
+.view.on { animation: xmViewIn 0.28s var(--xm-ease) both; }
+.msg { animation: xmMsgIn 0.22s var(--xm-ease) both; }
+.stat, .card, .set-card, .theme-card {
+  transition: transform 0.22s var(--xm-ease), border-color 0.2s, box-shadow 0.22s;
+}
+dialog[open] { animation: xmDialogIn 0.22s var(--xm-ease) both; }
+.toast.show { animation: xmToastIn 0.26s var(--xm-spring) both; }
+.sk {
+  background: linear-gradient(90deg, rgba(255,255,255,0.05) 25%, rgba(255,255,255,0.11) 50%, rgba(255,255,255,0.05) 75%);
+  background-size: 200% 100%;
+  animation: xmShimmer 1.35s linear infinite;
+}
+
+@keyframes xmViewIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes xmMsgIn {
+  from { opacity: 0; transform: translateY(6px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes xmDialogIn {
+  from { opacity: 0; transform: scale(0.96) translateY(8px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+@keyframes xmToastIn {
+  from { opacity: 0; transform: translateY(14px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes xmShimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+/* ---------- Settings Theme Grid (10 themes) ---------- */
+.seg.ten {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(128px, 1fr));
+  gap: 8px;
+  width: 100%;
+  border: 0;
+  background: transparent;
+  padding: 0;
+}
+.seg.ten button {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 9px 10px;
+  font-size: 12.5px;
+  text-align: center;
+  background: var(--panel2);
+}
+.seg.ten button.on {
+  background: var(--xm-grad-diag);
+  color: #FFFFFF;
+  border-color: transparent;
+  box-shadow: 0 6px 16px rgba(242, 57, 99, 0.28);
+}
+
+/* ---------- Accessibility & Reduced Motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+html.reduce-motion *, html.reduce-motion *::before, html.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+/* ---------- Mobile Overflow Guard ---------- */
+html, body { max-width: 100vw; overflow-x: hidden; }
+.badge-tier-grid img, .xm-logo-mark img { max-width: 100%; }
+
+/* ==========================================================================
+   v13 Upgrades:
+   1. Default White & Red (sada & red) theme polish & light-mode contrast fix
+   2. Admin panel option/dropdown/table/menu visibility & visual polish
+   3. Enhanced multi-stage animated ξmarni loading intro
+   ========================================================================== */
+
+/* ---------- White & Red (whitered) User App Polish ---------- */
+html[data-theme-key="whitered"] {
+  --bg: #F6F7F9;
+  --bg2: #FFFFFF;
+  --panel: #FFFFFF;
+  --panel2: #F1F3F6;
+  --glass: rgba(255, 255, 255, 0.92);
+  --line: rgba(15, 23, 42, 0.11);
+  --line-strong: rgba(229, 57, 53, 0.45);
+  --text: #0F172A;
+  --muted: #526074;
+  --accent: #E53935;
+  --accent2: #C62828;
+  --accent3: #F23963;
+  color-scheme: light;
+}
+html[data-theme-key="whitered"] body {
+  background:
+    radial-gradient(ellipse at 12% 0%, rgba(248, 108, 75, 0.09), transparent 46%),
+    radial-gradient(ellipse at 92% 100%, rgba(229, 57, 53, 0.08), transparent 48%),
+    var(--bg);
+  color: var(--text);
+}
+html[data-theme-key="whitered"] input,
+html[data-theme-key="whitered"] select,
+html[data-theme-key="whitered"] textarea,
+html[data-theme-key="minimal"] input,
+html[data-theme-key="minimal"] select,
+html[data-theme-key="minimal"] textarea {
+  background: #F4F5F8;
+  border-color: rgba(15, 23, 42, 0.16);
+  color: #0F172A;
+}
+html[data-theme-key="whitered"] select option,
+html[data-theme-key="minimal"] select option {
+  background: #FFFFFF;
+  color: #0F172A;
+}
+html[data-theme-key="whitered"] .chip,
+html[data-theme-key="minimal"] .chip {
+  background: #F1F3F7;
+  color: #1E293B;
+  border-color: rgba(15, 23, 42, 0.12);
+}
+html[data-theme-key="whitered"] .btn.ghost,
+html[data-theme-key="minimal"] .btn.ghost {
+  background: #FFFFFF;
+  color: #0F172A;
+  border-color: rgba(15, 23, 42, 0.16);
+}
+html[data-theme-key="whitered"] .icon-btn,
+html[data-theme-key="minimal"] .icon-btn {
+  background: rgba(15, 23, 42, 0.04);
+  color: #1E293B;
+  border-color: rgba(15, 23, 42, 0.12);
+}
+html[data-theme-key="whitered"] .card-glass,
+html[data-theme-key="whitered"] .set-card,
+html[data-theme-key="whitered"] .card,
+html[data-theme-key="whitered"] dialog {
+  background: #FFFFFF;
+  color: #0F172A;
+  border-color: rgba(15, 23, 42, 0.1);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+html[data-theme-key="whitered"] .seg.ten button,
+html[data-theme-key="minimal"] .seg.ten button {
+  background: #F4F5F8;
+  color: #1E293B;
+  border-color: rgba(15, 23, 42, 0.12);
+}
+
+/* ---------- Admin Dashboard Contrast & Option Visibility Fixes ---------- */
+html[data-atheme="whitered"],
+html[data-atheme="minimal"] {
+  color-scheme: light;
+}
+html[data-atheme="whitered"] .topbar,
+html[data-atheme="minimal"] .topbar,
+html[data-atheme="whitered"] .side,
+html[data-atheme="minimal"] .side,
+html[data-atheme="whitered"] .card,
+html[data-atheme="minimal"] .card,
+html[data-atheme="whitered"] .stat,
+html[data-atheme="minimal"] .stat,
+html[data-atheme="whitered"] .theme-card,
+html[data-atheme="minimal"] .theme-card,
+html[data-atheme="whitered"] .gate-card,
+html[data-atheme="minimal"] .gate-card,
+html[data-atheme="whitered"] .profile-menu,
+html[data-atheme="minimal"] .profile-menu,
+html[data-atheme="whitered"] dialog,
+html[data-atheme="minimal"] dialog {
+  background: #FFFFFF !important;
+  color: #0F172A !important;
+  border-color: rgba(15, 23, 42, 0.12) !important;
+}
+html[data-atheme="whitered"] select,
+html[data-atheme="minimal"] select,
+html[data-atheme="whitered"] input,
+html[data-atheme="minimal"] input,
+html[data-atheme="whitered"] textarea,
+html[data-atheme="minimal"] textarea {
+  background: #F4F5F8 !important;
+  color: #0F172A !important;
+  border: 1px solid rgba(15, 23, 42, 0.18) !important;
+}
+html[data-atheme="whitered"] select option,
+html[data-atheme="minimal"] select option {
+  background: #FFFFFF !important;
+  color: #0F172A !important;
+}
+/* Ensure dark-theme dropdown options remain legible on every browser */
+html[data-atheme="blackred"] select option,
+html[data-atheme="glow"] select option,
+html[data-atheme="midnight"] select option,
+html[data-atheme="aurora"] select option,
+html[data-atheme="coral"] select option,
+html[data-atheme="crimson"] select option,
+html[data-atheme="weather"] select option {
+  background: #18181C;
+  color: #F4F4F5;
+}
+html[data-atheme="whitered"] .nav-item,
+html[data-atheme="minimal"] .nav-item {
+  color: #475569;
+}
+html[data-atheme="whitered"] .nav-item:hover,
+html[data-atheme="minimal"] .nav-item:hover {
+  background: #F1F5F9;
+  color: #0F172A;
+}
+html[data-atheme="whitered"] .nav-item.on,
+html[data-atheme="minimal"] .nav-item.on {
+  background: rgba(229, 57, 53, 0.1);
+  color: #C62828;
+  font-weight: 600;
+}
+html[data-atheme="whitered"] .tbl th,
+html[data-atheme="minimal"] .tbl th {
+  background: #F8FAFC;
+  color: #334155;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.12);
+}
+html[data-atheme="whitered"] .tbl td,
+html[data-atheme="minimal"] .tbl td {
+  color: #0F172A;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+}
+html[data-atheme="whitered"] .profile-menu button,
+html[data-atheme="minimal"] .profile-menu button {
+  color: #0F172A;
+}
+html[data-atheme="whitered"] .profile-menu button:hover,
+html[data-atheme="minimal"] .profile-menu button:hover {
+  background: #F1F5F9;
+}
+html[data-atheme="whitered"] .theme-select,
+html[data-atheme="minimal"] .theme-select {
+  background: #F4F5F8;
+  border-color: rgba(15, 23, 42, 0.15);
+  color: #0F172A;
+}
+html[data-atheme="whitered"] .theme-select select,
+html[data-atheme="minimal"] .theme-select select {
+  background: transparent !important;
+  border: 0 !important;
+  color: #0F172A !important;
+}
+html[data-atheme="whitered"] .badge-tier-card,
+html[data-atheme="minimal"] .badge-tier-card {
+  background: #F8FAFC;
+  border-color: rgba(15, 23, 42, 0.12);
+  color: #0F172A;
+}
+
+/* Admin visual polish (elevation, focus, spacing) */
+.stat:hover, .card:hover, .theme-card:hover {
+  border-color: rgba(242, 57, 99, 0.35);
+}
+.theme-select {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 8px;
+  border-radius: 10px;
+  border: 1px solid var(--ad-line);
+  background: var(--ad-panel2);
+}
+.theme-select select {
+  width: auto;
+  min-width: 140px;
+  padding: 7px 4px;
+  border: 0;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ---------- Enhanced Animated ξmarni Loading Intro ---------- */
+.splash.xm-splash {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 10px;
+  background:
+    radial-gradient(ellipse 68% 58% at 50% 42%, rgba(248, 108, 75, 0.32), transparent 62%),
+    radial-gradient(ellipse 75% 65% at 50% 100%, rgba(234, 8, 120, 0.28), transparent 60%),
+    linear-gradient(160deg, #16090D 0%, #0A0A0A 52%, #190710 100%);
+  transition: opacity 0.55s var(--xm-ease), transform 0.55s var(--xm-ease), visibility 0.55s;
+}
+.splash.xm-splash.done {
+  opacity: 0;
+  transform: scale(1.04);
+  pointer-events: none;
+  visibility: hidden;
+}
+.splash.xm-splash::before {
+  content: "";
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(242, 57, 99, 0.28) 0%, transparent 68%);
+  animation: xmAuroraPulse 2.4s ease-in-out infinite;
+  pointer-events: none;
+}
+.splash.xm-splash .splash-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.splash.xm-splash .halo {
+  position: absolute;
+  width: 152px;
+  height: 152px;
+  border-radius: 50%;
+  border: 2px solid rgba(248, 108, 75, 0.45);
+  animation: xmRingExpand 2.1s var(--xm-ease) infinite;
+}
+.splash.xm-splash .trail.t1 {
+  animation: xmRingExpand 2.1s var(--xm-ease) 0.45s infinite !important;
+  border-radius: 50%;
+  border: 1.5px solid rgba(242, 57, 99, 0.42) !important;
+}
+.splash.xm-splash .splash-brand .xm-logo-mark {
+  position: relative;
+  overflow: hidden;
+  animation: xmEmblemFloat 1.9s var(--xm-ease) infinite;
+}
+.splash.xm-splash .splash-brand .xm-logo-mark::after {
+  content: "";
+  position: absolute;
+  inset: -40%;
+  background: linear-gradient(120deg, transparent 36%, rgba(255, 255, 255, 0.45) 50%, transparent 64%);
+  transform: translateX(-100%) rotate(15deg);
+  animation: xmShineSweep 1.8s var(--xm-ease) 0.25s infinite;
+}
+.splash-wordmark-stage .xm-xi-glide {
+  position: relative;
+  overflow: hidden;
+  animation: xmLogoGlideIn 1.1s var(--xm-spring) both;
+}
+.splash-wordmark-stage .xm-marni-reveal {
+  animation: xmWordGlowIn 0.8s var(--xm-ease) 0.48s forwards;
+}
+
+@keyframes xmAuroraPulse {
+  0%, 100% { transform: scale(0.92); opacity: 0.72; }
+  50% { transform: scale(1.16); opacity: 1; }
+}
+@keyframes xmRingExpand {
+  0% { transform: scale(0.76); opacity: 0.85; }
+  100% { transform: scale(1.65); opacity: 0; }
+}
+@keyframes xmEmblemFloat {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-7px) scale(1.03); }
+}
+@keyframes xmShineSweep {
+  0% { transform: translateX(-120%) rotate(15deg); }
+  65%, 100% { transform: translateX(120%) rotate(15deg); }
+}
+@keyframes xmLogoGlideIn {
+  0% { opacity: 0; transform: scale(0.35) translateX(52px) rotate(-18deg); }
+  55% { opacity: 1; transform: scale(1.12) translateX(0) rotate(4deg); }
+  100% { opacity: 1; transform: scale(1) translateX(0) rotate(0deg); }
+}
+@keyframes xmWordGlowIn {
+  0% { opacity: 0; transform: translateX(-18px) scale(0.96); filter: blur(5px); }
+  100% { opacity: 1; transform: translateX(0) scale(1); filter: blur(0); text-shadow: 0 0 28px rgba(242, 57, 99, 0.55); }
+}
+
+/* ---------- v14 Simple-Style Flat Vector Badge Icons ---------- */
+.xm-badge-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  margin-left: 5px;
+  vertical-align: -3px;
+  flex: none;
+  line-height: 1;
+}
+.xm-badge-icon .xm-badge-svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+.xm-badge-pill .xm-badge-svg {
+  width: 14px;
+  height: 14px;
+  display: block;
+  flex: none;
+}
+.xm-call-ext {
+  width: auto !important;
+  min-width: 44px;
+  padding: 0 10px;
+  font-size: 12px !important;
+  font-weight: 600;
+}
+.xm-call-ext.on {
+  background: var(--xm-grad-diag) !important;
+  color: #FFFFFF !important;
+  border-color: transparent !important;
+}
+
+/* ==========================================================================
+   v15 Complete Light-Theme Contrast Audit Fix
+   Fixes EVERY hardcoded light-on-dark color (#d4d4d8, #e4e4e7, #fca5a5, #fecaca, #fff)
+   across White & Red (whitered), Minimal White (minimal), and Custom Light themes.
+   ========================================================================== */
+html[data-theme="light"],
+html[data-theme-key="whitered"],
+html[data-theme-key="minimal"] {
+  --xm-light-text: #0F172A;
+  --xm-light-body: #334155;
+  --xm-light-muted: #526074;
+  --xm-light-red: #C62828;
+  --xm-light-red-deep: #991B1B;
+  --xm-light-red-soft: rgba(229, 57, 53, 0.1);
+}
+
+/* About page: crystal-clear dark text, crisp red accents & icons */
+html[data-theme="light"] .about-hero,
+html[data-theme-key="whitered"] .about-hero,
+html[data-theme-key="minimal"] .about-hero {
+  background: linear-gradient(160deg, #FFFFFF 0%, #FFF5F5 100%) !important;
+  border: 1px solid rgba(229, 57, 53, 0.22) !important;
+  color: #0F172A !important;
+  box-shadow: 0 12px 34px rgba(15, 23, 42, 0.06) !important;
+}
+html[data-theme="light"] .about-hero h1,
+html[data-theme-key="whitered"] .about-hero h1,
+html[data-theme-key="minimal"] .about-hero h1 {
+  color: #0F172A !important;
+}
+html[data-theme="light"] .about-tagline,
+html[data-theme-key="whitered"] .about-tagline,
+html[data-theme-key="minimal"] .about-tagline {
+  color: #C62828 !important;
+  font-weight: 700 !important;
+}
+html[data-theme="light"] .about-card,
+html[data-theme-key="whitered"] .about-card,
+html[data-theme-key="minimal"] .about-card {
+  background: #FFFFFF !important;
+  border: 1px solid rgba(15, 23, 42, 0.1) !important;
+  box-shadow: 0 8px 26px rgba(15, 23, 42, 0.05) !important;
+}
+html[data-theme="light"] .about-card h2,
+html[data-theme-key="whitered"] .about-card h2,
+html[data-theme-key="minimal"] .about-card h2 {
+  color: #0F172A !important;
+}
+html[data-theme="light"] .about-card p,
+html[data-theme-key="whitered"] .about-card p,
+html[data-theme-key="minimal"] .about-card p {
+  color: #334155 !important;
+}
+html[data-theme="light"] .about-card .ico,
+html[data-theme-key="whitered"] .about-card .ico,
+html[data-theme-key="minimal"] .about-card .ico,
+html[data-theme="light"] .mon-ic,
+html[data-theme-key="whitered"] .mon-ic,
+html[data-theme-key="minimal"] .mon-ic {
+  color: #C62828 !important;
+  background: rgba(229, 57, 53, 0.11) !important;
+}
+html[data-theme="light"] .about-sign,
+html[data-theme-key="whitered"] .about-sign,
+html[data-theme-key="minimal"] .about-sign {
+  color: #475569 !important;
+}
+
+/* Profile, Bio, Status, Empty states */
+html[data-theme="light"] .pbio,
+html[data-theme-key="whitered"] .pbio,
+html[data-theme-key="minimal"] .pbio { color: #1E293B !important; }
+html[data-theme="light"] .pstatus,
+html[data-theme-key="whitered"] .pstatus,
+html[data-theme-key="minimal"] .pstatus { color: #C62828 !important; }
+html[data-theme="light"] .empty-orb .ico,
+html[data-theme-key="whitered"] .empty-orb .ico,
+html[data-theme-key="minimal"] .empty-orb .ico { color: #C62828 !important; }
+
+/* Chat messages, senders, quotes, reply bar, file chips */
+html[data-theme="light"] .msg .sender,
+html[data-theme-key="whitered"] .msg .sender,
+html[data-theme-key="minimal"] .msg .sender,
+html[data-theme="light"] .msg:not(.mine) .quote b,
+html[data-theme-key="whitered"] .msg:not(.mine) .quote b,
+html[data-theme-key="minimal"] .msg:not(.mine) .quote b,
+html[data-theme="light"] .msg:not(.mine) .file .ico,
+html[data-theme-key="whitered"] .msg:not(.mine) .file .ico,
+html[data-theme-key="minimal"] .msg:not(.mine) .file .ico,
+html[data-theme="light"] .chip-file .ico,
+html[data-theme-key="whitered"] .chip-file .ico,
+html[data-theme-key="minimal"] .chip-file .ico,
+html[data-theme="light"] .pm-aud .ico,
+html[data-theme-key="whitered"] .pm-aud .ico,
+html[data-theme-key="minimal"] .pm-aud .ico { color: #C62828 !important; }
+
+html[data-theme="light"] .msg:not(.mine) .quote span,
+html[data-theme-key="whitered"] .msg:not(.mine) .quote span,
+html[data-theme-key="minimal"] .msg .quote span { color: #334155 !important; }
+
+html[data-theme="light"] .msg:not(.mine) small,
+html[data-theme-key="whitered"] .msg:not(.mine) small,
+html[data-theme-key="minimal"] .msg small { color: #64748B !important; }
+
+html[data-theme="light"] .msg.mine small,
+html[data-theme-key="whitered"] .msg.mine small,
+html[data-theme-key="minimal"] .msg.mine small { color: rgba(255, 255, 255, 0.85) !important; }
+
+html[data-theme="light"] .reply-bar,
+html[data-theme-key="whitered"] .reply-bar,
+html[data-theme-key="minimal"] .reply-bar {
+  color: #991B1B !important;
+  background: rgba(229, 57, 53, 0.08) !important;
+  border-top-color: rgba(229, 57, 53, 0.25) !important;
+}
+
+/* Pills, tags, buttons, hover states, links */
+html[data-theme="light"] .pill.green,
+html[data-theme-key="whitered"] .pill.green,
+html[data-theme-key="minimal"] .pill.green { background: #DCFCE7 !important; color: #166534 !important; }
+html[data-theme="light"] .pill.gray,
+html[data-theme-key="whitered"] .pill.gray,
+html[data-theme-key="minimal"] .pill.gray { background: #E2E8F0 !important; color: #1E293B !important; }
+html[data-theme="light"] .pill.amber,
+html[data-theme-key="whitered"] .pill.amber,
+html[data-theme-key="minimal"] .pill.amber { background: #FEF3C7 !important; color: #92400E !important; }
+html[data-theme="light"] .pill.red,
+html[data-theme-key="whitered"] .pill.red,
+html[data-theme-key="minimal"] .pill.red,
+html[data-theme="light"] .tag.sponsored,
+html[data-theme-key="whitered"] .tag.sponsored,
+html[data-theme-key="minimal"] .tag.sponsored { background: #FEE2E2 !important; color: #991B1B !important; }
+
+html[data-theme="light"] .btn.danger,
+html[data-theme-key="whitered"] .btn.danger,
+html[data-theme-key="minimal"] .btn.danger {
+  color: #B91C1C !important;
+  background: #FEE2E2 !important;
+  border-color: rgba(185, 28, 28, 0.35) !important;
+}
+html[data-theme="light"] .link:hover,
+html[data-theme-key="whitered"] .link:hover,
+html[data-theme-key="minimal"] .link:hover { color: #991B1B !important; }
+html[data-theme="light"] .who-btn:hover .who-txt b,
+html[data-theme-key="whitered"] .who-btn:hover .who-txt b,
+html[data-theme-key="minimal"] .who-btn:hover .who-txt b,
+html[data-theme="light"] .name-btn:hover,
+html[data-theme-key="whitered"] .name-btn:hover,
+html[data-theme-key="minimal"] .name-btn:hover,
+html[data-theme="light"] .act-like.on,
+html[data-theme-key="whitered"] .act-like.on,
+html[data-theme-key="minimal"] .act-like.on,
+html[data-theme="light"] .rx-bar button:hover,
+html[data-theme-key="whitered"] .rx-bar button:hover,
+html[data-theme-key="minimal"] .rx-bar button:hover { color: #C62828 !important; }
+html[data-theme="light"] .chip.on,
+html[data-theme-key="whitered"] .chip.on,
+html[data-theme-key="minimal"] .chip.on {
+  background: #E53935 !important;
+  color: #FFFFFF !important;
+  border-color: #E53935 !important;
+}
+html[data-theme="light"] .health-row.bad b,
+html[data-theme-key="whitered"] .health-row.bad b,
+html[data-theme-key="minimal"] .health-row.bad b,
+html[data-theme="light"] .call-status,
+html[data-theme-key="whitered"] .call-status,
+html[data-theme-key="minimal"] .call-status { color: #FCA5A5 !important; }
+
+/* Navigation rail polish on light theme */
+html[data-theme="light"] .rail,
+html[data-theme-key="whitered"] .rail,
+html[data-theme-key="minimal"] .rail {
+  background: #FFFFFF !important;
+  border-right: 1px solid rgba(15, 23, 42, 0.1) !important;
+}
+html[data-theme="light"] .rail .nav,
+html[data-theme-key="whitered"] .rail .nav,
+html[data-theme-key="minimal"] .rail .nav {
+  color: #334155 !important;
+}
+html[data-theme="light"] .rail .nav.on,
+html[data-theme-key="whitered"] .rail .nav.on,
+html[data-theme-key="minimal"] .rail .nav.on {
+  background: rgba(229, 57, 53, 0.1) !important;
+  color: #C62828 !important;
+}
+
+
+/* ---------- v24 Color Polish ---------- */
+html[data-theme="light"] .msg.mine,
+html[data-theme-key="whitered"] .msg.mine,
+html[data-theme-key="minimal"] .msg.mine {
+  background: linear-gradient(135deg, #EF4444 0%, #D9264E 55%, #C62828 100%) !important;
+  color: #FFFFFF !important;
+  border-color: rgba(198, 40, 40, 0.25) !important;
+}
+html[data-theme="light"] .msg.mine time,
+html[data-theme-key="whitered"] .msg.mine time,
+html[data-theme-key="minimal"] .msg.mine time {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+
+/* ---------- v29 Expanded premium themes ---------- */
+/* Pure Black / OLED Red */
+html[data-theme-key="pureblack"] {
+  --bg: #000000; --bg2: #0A0A0A; --panel: rgba(10, 10, 10, 0.96); --panel2: #141414;
+  --glass: rgba(18, 18, 18, 0.82); --line: rgba(255, 45, 85, 0.18); --line-strong: rgba(255, 45, 85, 0.55);
+  --text: #FFFFFF; --muted: #B8B2B8; --accent: #FF2D55; --accent2: #D91E48; --accent3: #FF6B8A;
+}
+html[data-theme-key="pureblack"] body { background: #000000; }
+
+/* Graphite & Crimson */
+html[data-theme-key="graphite"] {
+  --bg: #16171B; --bg2: #1E2026; --panel: rgba(30, 32, 38, 0.95); --panel2: #272932;
+  --glass: rgba(38, 40, 48, 0.8); --line: rgba(255, 255, 255, 0.1); --line-strong: rgba(225, 29, 72, 0.5);
+  --text: #F4F4F6; --muted: #A6A8B2; --accent: #E11D48; --accent2: #BE123C; --accent3: #FB7185;
+}
+
+/* Midnight Violet */
+html[data-theme-key="violet"] {
+  --bg: #0C0918; --bg2: #151024; --panel: rgba(21, 16, 36, 0.95); --panel2: #1D1734;
+  --glass: rgba(29, 23, 52, 0.8); --line: rgba(196, 181, 253, 0.14); --line-strong: rgba(168, 85, 247, 0.5);
+  --text: #F5F3FF; --muted: #B7AED6; --accent: #A855F7; --accent2: #7C3AED; --accent3: #EC4899;
+}
+html[data-theme-key="violet"] body {
+  background: radial-gradient(ellipse at 12% 0%, rgba(168, 85, 247, 0.16), transparent 44%),
+    radial-gradient(ellipse at 88% 100%, rgba(236, 72, 153, 0.14), transparent 46%), var(--bg);
+}
+
+/* Ocean Blue */
+html[data-theme-key="ocean"] {
+  --bg: #06121D; --bg2: #0A1B2A; --panel: rgba(10, 27, 42, 0.95); --panel2: #102739;
+  --glass: rgba(16, 39, 57, 0.8); --line: rgba(125, 211, 252, 0.14); --line-strong: rgba(14, 165, 233, 0.5);
+  --text: #F0F9FF; --muted: #9DB8CC; --accent: #0EA5E9; --accent2: #0284C7; --accent3: #38BDF8;
+}
+html[data-theme-key="ocean"] body {
+  background: radial-gradient(ellipse at 15% 0%, rgba(56, 189, 248, 0.14), transparent 44%), var(--bg);
+}
+
+/* Emerald Slate */
+html[data-theme-key="emerald"] {
+  --bg: #0B1714; --bg2: #10221D; --panel: rgba(16, 34, 29, 0.95); --panel2: #163028;
+  --glass: rgba(22, 48, 40, 0.8); --line: rgba(110, 231, 183, 0.14); --line-strong: rgba(16, 185, 129, 0.5);
+  --text: #ECFDF5; --muted: #9DBFB2; --accent: #10B981; --accent2: #059669; --accent3: #34D399;
+}
+
+/* Warm Cream (light) */
+html[data-theme-key="cream"] {
+  --bg: #F6ECDD; --bg2: #FFF8EE; --panel: rgba(255, 250, 242, 0.96); --panel2: #F1E4CF;
+  --glass: rgba(255, 250, 242, 0.88); --line: rgba(120, 72, 20, 0.16); --line-strong: rgba(194, 65, 12, 0.42);
+  --text: #2A1D12; --muted: #6E5844; --accent: #C2410C; --accent2: #9A3412; --accent3: #EA580C;
+}
+html[data-theme-key="cream"] body {
+  background: radial-gradient(ellipse at 0% 0%, rgba(234, 88, 12, 0.08), transparent 44%), var(--bg);
+}
+html[data-theme-key="cream"] input,
+html[data-theme-key="cream"] select,
+html[data-theme-key="cream"] textarea {
+  background: #FFFDF8; border-color: rgba(120, 72, 20, 0.22); color: #2A1D12;
+}
+
+/* High Contrast (accessibility) */
+html[data-theme-key="contrast"] {
+  --bg: #000000; --bg2: #0D0D0D; --panel: #111111; --panel2: #1A1A1A;
+  --glass: rgba(17, 17, 17, 0.94); --line: rgba(255, 255, 255, 0.55); --line-strong: #FACC15;
+  --text: #FFFFFF; --muted: #E5E5E5; --accent: #FACC15; --accent2: #FBBF24; --accent3: #FDE68A;
+}
+html[data-theme-key="contrast"] body { background: #000000; }
+html[data-theme-key="contrast"] .btn:not(.ghost):not(.danger) { box-shadow: 0 0 0 2px #FACC15; }
